@@ -23,6 +23,10 @@
     "hexo-server": "0.2.2"
   },
   "resolutions": {
-    "tar": "^8.0.0"
+    "tar": "^8.0.0",
+    "cross-spawn": "^7.1.1",
+    "decode-uri-component": "^0.5.1",
+    "compression": "^1.8.2",
+    "brace-expansion": "^1.1.21"
   }
 }
